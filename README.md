@@ -1,6 +1,6 @@
 # Welcome to your BuidlGuidl Batch!
 
-🧨 Congratulations on joining a BuidlGuidl Batch! You've completed SpeedRunEthereum and gotten your feet wet in Scaffold-ETH, Solidity coding, deploying contracts, and basic front-end development. Now it's time to take the next step on your educational journey!
+🧨 Congratulations on joining a BuidlGuidl Batch! You've completed Speedrun Ethereum and gotten your feet wet in Scaffold-ETH, Solidity coding, deploying contracts, and basic front-end development. Now it's time to take the next step on your educational journey!
 
 🧙‍♂️ Along with your fellow batch members and BuidlGuidl mentors you'll learn how to collaborate, meaningfully contribute to GitHub repositories, create and handle issues and pull requests, follow best practices in version control, and dive deeper into full-scale dApp development.
 
@@ -67,7 +67,7 @@ So if you want to take your GitHub skills to the next level, start actively enga
 
 ## After Graduation
 
-After successfully graduating, we have futher challenges for you to tackle. If you haven't done all the SpeedRunEthereum challenges, give them a try.
+After successfully graduating, we have futher challenges for you to tackle. If you haven't done all the Speedrun Ethereum challenges, give them a try.
 Then there is the ETH Tech Tree and also our Capture the Flag (CTF) challenges to hone and practice your solidity skills.
 If you run through a couple of these and want to continue building, you’ll have the opportunity to apply for a builder’s grant to develop a full-scale dApp! Acceptance will depend on both your contributions during the batch program and the description in the application of your project. For more details on the process and how to apply, please checkout the following [link](https://buidlguidl.notion.site/BuidlGuidl-Grant-Application-3aeae22606944cbfa91b7f958dd38a9b) and if you have questions, feel free to approach us.
 
